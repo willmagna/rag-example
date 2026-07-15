@@ -77,7 +77,7 @@ Answer: Employees may work from home on Mondays and Fridays...
 To test only the connection to the Gemini API, without the RAG pipeline:
 
 ```bash
-python googleLLMtest.py
+python google_llm_test.py
 ```
 
 ## Using your own document
